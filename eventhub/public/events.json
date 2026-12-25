@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "React Study Jam",
+    "date": "2027-01-09",
+    "location": "Adama",
+    "category": "Workshop",
+    "description": "A relaxed Saturday session where we work through hooks, routing and forms together. Bring your laptop and one question you are stuck on."
+  },
+  {
+    "id": 2,
+    "name": "Women in Tech Meetup",
+    "date": "2027-01-16",
+    "location": "Addis Ababa",
+    "category": "Meetup",
+    "description": "An evening of short talks and open conversation about learning to code, finding mentors and building a first portfolio."
+  },
+  {
+    "id": 3,
+    "name": "Open Source Weekend",
+    "date": "2027-01-23",
+    "location": "Online",
+    "category": "Workshop",
+    "description": "Pick a beginner-friendly issue, make your first pull request and get friendly feedback from volunteers who have done it before."
+  },
+  {
+    "id": 4,
+    "name": "Campus Hack Day",
+    "date": "2027-02-06",
+    "location": "Adama",
+    "category": "Conference",
+    "description": "Teams of three build a small web app in one day around a surprise theme. Demos at the end and prizes for the most creative ideas."
+  },
+  {
+    "id": 5,
+    "name": "UI Design Crash Course",
+    "date": "2027-02-13",
+    "location": "Online",
+    "category": "Workshop",
+    "description": "Learn spacing, colour and typography in two hours, then redesign a real screen from a short brief using free tools."
+  },
+  {
+    "id": 6,
+    "name": "Career Talk: First Developer Job",
+    "date": "2027-02-20",
+    "location": "Addis Ababa",
+    "category": "Conference",
+    "description": "Working developers share how they got their first job, what interviews really look like and what they wish they had practised sooner."
+  },
+  {
+    "id": 7,
+    "name": "Coding Games Night",
+    "date": "2027-03-06",
+    "location": "Adama",
+    "category": "Social",
+    "description": "Puzzles, quick coding challenges and snacks. No experience needed, just come ready to have fun and meet other learners."
+  },
+  {
+    "id": 8,
+    "name": "Portfolio Review Clinic",
+    "date": "2027-03-13",
+    "location": "Online",
+    "category": "Meetup",
+    "description": "Share your portfolio link and get honest, kind feedback from mentors on your projects, your README files and your live demos."
+  }
+]
